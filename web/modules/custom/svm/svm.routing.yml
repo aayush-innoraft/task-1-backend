@@ -1,0 +1,7 @@
+entity.svm_vendor.settings:
+  path: 'admin/structure/svm-vendor'
+  defaults:
+    _form: '\Drupal\svm\Form\VendorSettingsForm'
+    _title: 'vendor'
+  requirements:
+    _permission: 'administer svm_vendor'

@@ -1,0 +1,3 @@
+administer svm_vendor:
+  title: 'Administer vendors'
+  restrict access: true

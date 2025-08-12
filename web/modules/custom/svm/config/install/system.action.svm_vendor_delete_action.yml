@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - svm
+id: svm_vendor_delete_action
+label: 'Delete vendors'
+type: svm_vendor
+plugin: entity:delete_action:svm_vendor
+configuration: {  }

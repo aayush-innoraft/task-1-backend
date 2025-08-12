@@ -1,0 +1,5 @@
+svm_vendor.add_form:
+  title: 'Add vendor'
+  route_name: entity.svm_vendor.add_form
+  appears_on:
+    - entity.svm_vendor.collection

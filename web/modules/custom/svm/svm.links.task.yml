@@ -1,0 +1,9 @@
+entity.svm_vendor.settings:
+  title: 'Settings'
+  route_name: entity.svm_vendor.settings
+  base_route: entity.svm_vendor.settings
+entity.svm_vendor.collection:
+  title: 'vendors'
+  route_name: entity.svm_vendor.collection
+  base_route: system.admin_content
+  weight: 10

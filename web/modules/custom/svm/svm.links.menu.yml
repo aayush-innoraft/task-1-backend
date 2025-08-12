@@ -1,0 +1,11 @@
+entity.svm_vendor.settings:
+  title: 'vendor'
+  description: 'Configure a vendor entity type.'
+  route_name:  entity.svm_vendor.settings
+  parent: system.admin_structure
+
+entity.svm_vendor.collection:
+  title: 'vendors'
+  description: 'List of vendors.'
+  route_name: entity.svm_vendor.collection
+  parent: system.admin_content
