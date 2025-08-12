@@ -1,0 +1,4 @@
+name: simple-vendor-marketplace
+recipe: drupal10
+config:
+  webroot: web

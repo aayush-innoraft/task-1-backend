@@ -1,0 +1,5 @@
+name: SVM 
+type: module
+description: 'SVM module for managing support vector machines.'
+core_version_requirement: ^10
+package: Custom
